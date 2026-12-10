@@ -92,7 +92,7 @@ And looking at Storm specifically, it was the wrong fit on both counts:
 {: .note }
 None of this makes Michael's method wrong. It's a deliberate, context-dependent tool, and in the context he uses it, it makes sense. The mistake was mine: copying the method without the reasoning behind it.
 
-Since then, I've switched to a safer approach for Storm: **shaping the retrieve**. I'll write up how we're shaping Storm's retrieve separately.
+Since then, I've switched to a safer approach for Storm: **shaping the retrieve**. I've written up how we're doing it here: [Shaping Storm's Dumbbell Retrieve](https://blog.shafikwalakaka.com/canine-chronicles/storm-dumbbell-retrieve).
 
 ## Conclusion
 
